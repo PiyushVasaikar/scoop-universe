@@ -1,3 +1,13 @@
 [server]
 enableStaticServing = true
 headless = true
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[theme]
+base = "dark"
+backgroundColor = "#D65279"
+secondaryBackgroundColor = "#D65279"
+textColor = "#FFF6F9"
